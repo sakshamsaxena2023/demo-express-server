@@ -1,0 +1,16 @@
+{
+  "name": "dummy-to-deploy",
+  "version": "1.0.0",
+  "description": "to study about the deployement",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "author": "saksham saxena",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
